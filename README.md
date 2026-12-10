@@ -56,7 +56,7 @@ Columns accepted in an uploaded file: `text` (required), `platform` (gmaps, tikt
 
 | Name | Role |
 | --- | --- |
-| Ghala Alshreef | Team lead, presentation |
+| Ghala Alshreef | Team lead, presentation & Agent development |
 | Lamis AlJabli | Data collection |
 | Zaha Alruwais | Data analysis |
 | Ghaida bin Maadi | Agent development |
